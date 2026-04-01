@@ -1,7 +1,19 @@
 import { Badge } from "@/components/ui/badge";
 
 const AboutMe = () => {
-    const servicesBedge = ["Graphic Design", "User Experience", "Mobile App Design", "Brand Identity", "Responsive Design", "Prototyping", "Illustration", "Motion Graphics", "Print Design", "UI Development", "Interactive Media"];
+    const servicesBedge = [
+      "Software Engineering",
+      "Full-Stack Development",
+      "Backend Development",
+      "API Design",
+      "Web Applications",
+      "Database Design",
+      "Distributed Systems",
+      "System Programming",
+      "Performance & Optimization",
+      "Clean Architecture"
+    ];
+
     return (
         <section>
             <div className="container">
@@ -9,8 +21,19 @@ const AboutMe = () => {
                     <div className="flex flex-col gap-9 sm:gap-12 max-w-3xl mx-auto px-4 sm:px-7 py-11 md:py-20">
                         <div className="flex flex-col gap-4">
                             <p className="text-sm tracking-[2px] text-primary uppercase font-medium">About Me</p>
-                            <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-[32px]">Hey there. I'm Elena — UX/UI designer based in Brooklyn, currently <span className="bg-[linear-gradient(90deg,_rgba(243,202,77,0.4)_0%,_rgba(243,202,77,0.05)_100%)]">crafting digital products</span> at <span className="border-b-2">WrapPixel</span>, a SaaS startup focused on productivity tools.</h2>
-                            <h5 className="text-secondary font-normal">Previously at Oak Studio, and creator of DesignKit and MentalWell.</h5>
+                            <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-[32px] leading-snug">
+                              Hey there. I'm Axel —{" "}
+                              <span className="bg-[linear-gradient(90deg,_rgba(243,202,77,0.4)_0%,_rgba(243,202,77,0.05)_100%)]">
+                                a software engineer
+                              </span>{" "}
+                              based in Canada, crafting end-to-end digital products from backend logic to polished user interfaces.
+                            </h2>
+
+                            <p className="text-base text-secondary">
+                              I work across <span className="border-b-2 border-primary">web platforms, APIs, and data systems</span>, 
+                              with a strong interest in building tools that are reliable, scalable, and actually useful to real users.
+                            </p>
+                            <h5 className="text-secondary font-normal">Built multiple academic and personal projects in full-stack development, distributed systems, and data-driven applications.</h5>
                         </div>
                         <div className="flex flex-col gap-4">
                             <p className="text-sm text-primary uppercase font-medium">Services</p>

@@ -34,26 +34,26 @@ const HeroSection = () => {
                                 <span className="absolute bottom-2.5 right-5 w-4 h-4 bg-green-500 border-2 border-white rounded-full" />
                             </div>
                             <div className="flex flex-col gap-2 sm:gap-3 items-center text-center xs:items-start">
-                                <h1>Elena Marsh</h1>
-                                <p className="text-violet-700 font-normal">Senior UI & UX Designer</p>
+                                <h1>Axel-Auguste</h1>
+                                <p className="text-violet-700 font-normal">Software Engineer</p>
                                 <div className="flex items-center gap-2">
                                     <Image src={"/images/icon/map-icon.svg"} alt="map-icon" width={20} height={20} />
-                                    <p className="text-primary">Brooklyn, NYC</p>
+                                    <p className="text-primary">Montréal, QC</p>
                                 </div>
                             </div>
                             <div className="flex flex-col md:flex-row items-center gap-4">
                                 <div className="flex items-center gap-2">
-                                    {socialIcon?.map((value, index) => {
+                                    {/*{socialIcon?.map((value, index) => {
                                         return (
                                             <Link href={value?.href} key={index} className="w-fit p-2.5 sm:p-3.5 hover:bg-primary/5 border border-primary/10 rounded-full">
                                                 <Image src={value?.img} alt={value?.icon} width={18} height={18} />
                                             </Link>
                                         )
-                                    })}
+                                    })}*/}
                                 </div>
                                 <Button asChild className="h-auto rounded-full p-0.5!">
                                     <Link
-                                        href="#"
+                                        href="https://www.github.com/Axel35"
                                         className="inline-block p-0.5 rounded-full bg-[linear-gradient(96.09deg,_#9282F8_12.17%,_#F3CA4D_90.71%)]"
                                     >
                                         <span className="flex items-center gap-3 bg-primary hover:bg-[linear-gradient(96.09deg,_#9282F8_12.17%,_#F3CA4D_90.71%)] py-2.5 px-5 rounded-full">
@@ -63,7 +63,7 @@ const HeroSection = () => {
                                                 width={14}
                                                 height={14}
                                             />
-                                            <span className="text-sm sm:text-base font-semibold text-white">Get in touch</span>
+                                            <span className="text-sm sm:text-base font-semibold text-white">Github</span>
                                         </span>
                                     </Link>
                                 </Button>

@@ -13,12 +13,12 @@ const page = () => {
       <Divider/>
       <AboutMe/>
       <Divider/>
-      <FeaturedWork/>
-      <Divider/>
+      {/*<FeaturedWork/>
+      <Divider/>*/}
       <Experience/>
       <Divider/>
-      <Education/>
-      <Divider/>
+      {/*<Education/>
+      <Divider/>*/}
       <ProjectOverview/>
       <Divider/>
     </main>
