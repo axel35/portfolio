@@ -1,27 +1,10 @@
-"use client";
 import Image from "next/image"
 import Link from "next/link"
-import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
+import { featuredWork } from "@/data/portfolio";
+import { assetPath } from "@/lib/site";
 
 const FeaturedWork = () => {
-    const [featureWork, setFeatureWork] = useState<any>(null);
-
-    useEffect(() => {
-        const fetchData = async () => {
-            try {
-                const res = await fetch('/api/featured-work')
-                if (!res.ok) throw new Error('Failed to fetch')
-                const data = await res.json()
-                setFeatureWork(data?.featureWork)
-            } catch (error) {
-                console.error('Error fetching services:', error)
-            }
-        }
-
-        fetchData()
-    }, [])
-
     return (
         <section>
             <div className="container">
@@ -37,7 +20,7 @@ const FeaturedWork = () => {
                         </div>
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-2 border-t border-primary/10">
-                        {featureWork?.map((value: any, index: number) => {
+                        {featuredWork.map((value, index) => {
                             const isRightCol = index % 2 === 1;
 
                             return (
@@ -47,7 +30,7 @@ const FeaturedWork = () => {
                                 >
                                     <Link href={"/"} className="overflow-hidden">
                                         <Image
-                                            src={value?.image}
+                                            src={assetPath(value.image)}
                                             alt="Image"
                                             width={490}
                                             height={300}

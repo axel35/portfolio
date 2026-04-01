@@ -1,25 +1,6 @@
-"use client";
-import Image from "next/image"
-import { useEffect, useState } from "react";
+import { experienceData } from "@/data/portfolio";
 
 const Experience = () => {
-    const [experienceData, setExperienceData] = useState<any>(null);
-
-    useEffect(() => {
-        const fetchData = async () => {
-            try {
-                const res = await fetch('/api/page-data')
-                if (!res.ok) throw new Error('Failed to fetch')
-                const data = await res.json()
-                setExperienceData(data?.experienceData)
-            } catch (error) {
-                console.error('Error fetching services:', error)
-            }
-        }
-
-        fetchData()
-    }, [])
-
     return (
         <section>
             <div className="container">
@@ -31,7 +12,7 @@ const Experience = () => {
                     </div>
                     <div className="border-t border-primary/10">
                         <div className="flex flex-col max-w-3xl mx-auto px-4 sm:px-7 py-9 md:py-16 ">
-                            {experienceData?.map((value: any, index: any) => {
+                            {experienceData.map((value, index) => {
                                 return (
                                     <div
                                         key={index}
@@ -39,12 +20,12 @@ const Experience = () => {
                                         <div className="flex flex-wrap gap-5 items-center justify-between">
                                             <h5>{value?.title}</h5>
                                             <div className="flex items-center gap-2.5 border border-primary/10 rounded-lg py-1.5 px-3">
-                                                <div className={`w-4 h-2 rounded-sm ${value?.endYear == "Present" ? 'bg-primary' : 'bg-primary/10'} `} />
+                                                <div className={`w-4 h-2 rounded-sm ${value.year === "Present" ? 'bg-primary' : 'bg-primary/10'} `} />
                                                 <p className="text-sm xs:text-base text-primary">{value?.year}</p>
                                             </div>
                                         </div>
                                         <ul>
-                                            {value?.bulletPoints?.map((point: any, index: any) => {
+                                            {value.bulletPoints.map((point, index) => {
                                                 return (
                                                     <li
                                                         key={index}
