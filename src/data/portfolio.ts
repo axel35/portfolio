@@ -41,6 +41,24 @@ export const featuredWork: FeaturedWorkItem[] = [
 
 export const experienceData: ExperienceItem[] = [
   {
+    title: "Full-stack mobile app O'ser",
+    year: "2026",
+    bulletPoints: [
+      "This is a mobile application that allows users to order food from local restaurants based on their location, with a focus on user experience and ease of use",
+      "Implemented using React Native for the front-end, Node.js and Express for the back-end, and PostgreSQL for the database, with a focus on performance and scalability",
+    ],
+  },
+  {
+    title: "Compiler based on RISC-V Assembly",
+    year: "2026",
+    bulletPoints: [
+      "This compiler uses a custom language called axel++ to generate RISC-V assembly code, which is then assembled and executed using the RARS simulator",
+      "The compiler supports basic arithmetic operations, control flow, and function calls, with a focus on generating efficient assembly code and many other features",
+      "The compiler is designed to be modular and extensible, allowing for easy addition of new features and optimizations",
+      "Implemented using C for the compiler front-end and back-end, with RISC-V assembly for the generated code, and python to create project, tests and automate the compilation process",
+    ],
+  },
+  {
     title: "RISC-V Assembly : Bitset library",
     year: "2026",
     bulletPoints: [
