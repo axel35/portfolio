@@ -26,15 +26,6 @@ const HeroSection = () => {
                                 </div>
                             </div>
                             <div className="flex flex-col md:flex-row items-center gap-4">
-                                <div className="flex items-center gap-2">
-                                    {/*{socialIcon?.map((value, index) => {
-                                        return (
-                                            <Link href={value?.href} key={index} className="w-fit p-2.5 sm:p-3.5 hover:bg-primary/5 border border-primary/10 rounded-full">
-                                                <Image src={value?.img} alt={value?.icon} width={18} height={18} />
-                                            </Link>
-                                        )
-                                    })}*/}
-                                </div>
                                 <Button asChild className="h-auto rounded-full p-0.5!">
                                     <Link
                                         href="https://www.github.com/Axel35"
@@ -61,4 +52,3 @@ const HeroSection = () => {
 }
 
 export default HeroSection
-
