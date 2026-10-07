@@ -158,11 +158,10 @@ export const educationData: EducationItem[] = [
 
 export const projectOverview = {
   caseStudies: [
-    { name: "Food Inspection", url: "http://18.119.156.48:5000" },
-    { name: "ThreeJS orbit", url: "http://18.119.156.48/5171_2/index.html" },
+    { name: "ThreeJS orbit", url: "https://axel35.github.io/tp2-inf5071-h25" },
     {
       name: "ThreeJS 3D visualization",
-      url: "http://18.119.156.48/5171_3/index.html",
+      url: "https://axel35.github.io/tp3-inf5071-h25",
     },
   ] satisfies ProjectLink[],
 };
